@@ -1,4 +1,4 @@
-# Voicemod Professional — Windows 10 & 11 · desktop guide
+# Voicemod Pro — Windows 10 & 11 · desktop guide
 
 ## This version
 
